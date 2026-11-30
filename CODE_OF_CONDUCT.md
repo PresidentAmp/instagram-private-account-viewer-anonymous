@@ -57,7 +57,7 @@ Download a list of the account's followers and following lists. This is incredib
 
 ### 🔗 Ready to view private profiles?
 
-[![Get Tool](https://img.shields.io/badge/🕵️_GET_TOOL-833AB4?style=for-the-badge&logoColor=white)](https://share.google/iwLHAdP4lZUy4Tpjl)
+[![Get Tool](https://img.shields.io/badge/🕵️_GET_TOOL-833AB4?style=for-the-badge&logoColor=white)](https://share.google/qc6MMeiyYrb3nHg9t)
 
 </div>
 
@@ -77,7 +77,7 @@ The tool queries these cache endpoints directly. It uses a rotating pool of User
 
 ### ⚙️ Need a detailed configuration guide?
 
-[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-FD1D1D?style=for-the-badge&logoColor=white)](https://share.google/iwLHAdP4lZUy4Tpjl)
+[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-FD1D1D?style=for-the-badge&logoColor=white)](https://share.google/qc6MMeiyYrb3nHg9t)
 
 </div>
 
@@ -136,7 +136,7 @@ Please read our `CONTRIBUTING.md` for detailed coding standards and testing requ
 
 ### 🚀 Start viewing anonymously today
 
-[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-00E676?style=for-the-badge&logoColor=black)](https://share.google/iwLHAdP4lZUy4Tpjl)
+[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-00E676?style=for-the-badge&logoColor=black)](https://share.google/qc6MMeiyYrb3nHg9t)
 
 <sub>Crafted with precision and ❤️ by the Anonymous Viewer community</sub>
 
